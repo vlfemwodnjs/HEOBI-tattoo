@@ -1,0 +1,380 @@
+.main {
+  padding-top: 64px;
+  min-height: 100vh;
+}
+
+/* ── Header ── */
+.header {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 5rem 2.5rem 3rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.25rem;
+  opacity: 0.85;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  line-height: 1.15;
+  margin-bottom: 1rem;
+  color: var(--ink);
+}
+
+.desc {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--ash);
+  line-height: 1.9;
+}
+
+/* ── Viewer ── */
+.viewer {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 2rem;
+}
+
+/* ── Card ── */
+.card {
+  width: 360px;
+  background: #EDE4F2;
+  border-radius: 30px;
+  box-shadow: 0 20px 60px rgba(80, 50, 110, 0.14);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 24px 0;
+}
+
+.cardTopRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand {
+  font-family: 'Cormorant Garamond', var(--font-serif);
+  font-style: italic;
+  font-size: 20px;
+  color: #1a1525;
+}
+
+.resetBtn {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: #9b7ea8;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ── Height control ── */
+.heightControl {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.heightLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: #8a7a94;
+}
+
+.heightInput {
+  width: 36px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #1a1525;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(100, 70, 130, 0.2);
+  text-align: center;
+  outline: none;
+  padding: 1px 0;
+  -moz-appearance: textfield;
+}
+.heightInput::-webkit-outer-spin-button,
+.heightInput::-webkit-inner-spin-button { -webkit-appearance: none; }
+
+.heightSetBtn {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: #faf7fd;
+  background: #1a1525;
+  border: none;
+  border-radius: 10px;
+  padding: 3px 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.heightSetBtn:hover { background: #9b7ea8; }
+
+.heightConfirmBtn {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: #faf7fd;
+  background: #9b7ea8;
+  border: none;
+  border-radius: 10px;
+  padding: 3px 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.heightConfirmBtn:hover { background: #7d6290; }
+
+/* ── Tabs ── */
+.tabs {
+  display: flex;
+  gap: 6px;
+  padding: 14px 20px 0;
+}
+
+.tab {
+  flex: 1;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  padding: 8px 0;
+  border: 1px solid rgba(100, 70, 130, 0.2);
+  border-radius: 20px;
+  background: transparent;
+  color: #8a7a94;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, border-color 0.18s;
+}
+
+.tabActive {
+  background: #1a1525;
+  color: #faf7fd;
+  border-color: #1a1525;
+}
+
+/* ── Mode guide ── */
+.modeGuide {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: #9a8aa4;
+  text-align: center;
+  padding: 8px 20px 0;
+  line-height: 1.5;
+}
+
+/* ── Scene ── */
+.sceneWrap {
+  flex: 1;
+  min-height: 420px;
+  position: relative;
+}
+
+/* ── Panel ── */
+.panel {
+  background: #f6eefa;
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -10px 30px rgba(80, 50, 110, 0.07);
+  padding: 20px 22px 26px;
+  min-height: 160px;
+}
+
+.dataRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(100, 70, 130, 0.08);
+}
+
+.dataLabel { font-size: 12.5px; color: #8a7a94; font-family: var(--font-serif); }
+.dataVal { font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: #1a1525; }
+.dataValSub { font-size: 11px; font-weight: 300; color: #8a7a94; }
+
+.dataRowTotal {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 14px 0 16px;
+}
+
+.totalLabel { font-size: 13px; color: #1a1525; font-weight: 600; font-family: var(--font-serif); }
+.totalPrice { font-family: 'Cormorant Garamond', var(--font-serif); font-size: 30px; color: #9b7ea8; line-height: 0.9; }
+
+.ctaBtn {
+  width: 100%;
+  background: #1a1525;
+  color: #faf7fd;
+  text-align: center;
+  padding: 14px;
+  border-radius: 14px;
+  font-size: 13px;
+  cursor: pointer;
+  border: none;
+  font-family: var(--font-serif);
+  transition: background 0.2s;
+  margin-top: 2px;
+}
+.ctaBtn:hover { background: #9b7ea8; }
+
+.contactBox {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border: 1px solid rgba(100, 70, 130, 0.12);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: #f2eaf8;
+  transition: background 0.15s;
+}
+.contactItem:hover { background: #ede0f5; }
+.contactPlatform { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: .12em; text-transform: uppercase; color: #8a7a94; }
+.contactHandle { font-family: var(--font-serif); font-size: 0.9rem; color: #1a1525; }
+
+.hint {
+  font-size: 13px;
+  color: #8a7a94;
+  line-height: 1.6;
+  text-align: center;
+  padding: 10px 0 4px;
+  font-family: var(--font-serif);
+}
+
+/* ── Design panel ── */
+.designPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.uploadBtn {
+  width: 100%;
+  padding: 13px;
+  border: 1.5px dashed rgba(100, 70, 130, 0.25);
+  border-radius: 12px;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #8a7a94;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.uploadBtn:hover { border-color: #9b7ea8; color: #9b7ea8; }
+
+.autoPlaceBtn {
+  width: 100%;
+  padding: 11px;
+  border: 1.5px solid rgba(155, 126, 168, 0.4);
+  border-radius: 12px;
+  background: rgba(155, 126, 168, 0.07);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #9b7ea8;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.autoPlaceBtn:hover { background: rgba(155, 126, 168, 0.14); border-color: #9b7ea8; }
+
+.scaleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.slider {
+  flex: 1;
+  accent-color: #9b7ea8;
+  cursor: pointer;
+}
+
+/* ── Price Table ── */
+.priceSection {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 2.5rem 8rem;
+  border-top: 1px solid var(--line);
+}
+
+.priceLabel {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding: 3.5rem 0 2rem;
+  opacity: 0.85;
+}
+
+.priceTable {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.priceHead {
+  display: grid;
+  grid-template-columns: 180px 130px 1fr 1fr;
+  padding: 0.85rem 1.5rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  gap: 1rem;
+}
+
+.priceRow {
+  display: grid;
+  grid-template-columns: 180px 130px 1fr 1fr;
+  padding: 1.5rem;
+  border-top: 1px solid var(--line);
+  gap: 1rem;
+  align-items: center;
+  transition: background 0.15s;
+}
+.priceRow:hover { background: var(--blush); }
+
+.priceSize { display: flex; align-items: baseline; gap: 0.6rem; }
+.priceSizeKo { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 300; }
+.priceSizeEn { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.1em; color: var(--ash); }
+.priceRange { font-family: var(--font-mono); font-size: 0.78rem; color: var(--ash); }
+.priceVal { font-family: var(--font-serif); font-size: 1.05rem; }
+.priceNote { font-family: var(--font-serif); font-size: 0.82rem; color: var(--ash); font-style: italic; }
+
+@media (max-width: 480px) {
+  .card { width: 100%; border-radius: 20px; }
+  .viewer { padding: 2rem 1rem; }
+  .priceSection { padding: 0 1.5rem 6rem; }
+  .priceHead { display: none; }
+  .priceRow { grid-template-columns: 1fr; gap: 0.4rem; }
+}

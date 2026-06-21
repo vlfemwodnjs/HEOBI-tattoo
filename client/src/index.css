@@ -1,0 +1,46 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&family=Noto+Serif+KR:wght@300;400&display=swap');
+
+:root {
+  --ink: #1a1525;
+  --paper: #faf7fd;
+  --ash: #7e7088;
+  --smoke: #c0b2cc;
+  --accent: #9e82b0;
+  --accent-light: #c4a8d8;
+  --blush: #f2eaf8;
+  --line: rgba(110, 80, 140, 0.1);
+
+  --font-serif: 'Cormorant Garamond', 'Noto Serif KR', serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--paper);
+  color: var(--ink);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+::selection {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--paper); }
+::-webkit-scrollbar-thumb { background: var(--smoke); border-radius: 3px; }

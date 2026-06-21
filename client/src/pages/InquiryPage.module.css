@@ -1,0 +1,180 @@
+.main {
+  padding-top: 64px;
+  max-width: 680px;
+  margin: 0 auto;
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+}
+
+.header {
+  padding: 6rem 0 4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+  opacity: 0.85;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  margin-bottom: 1.25rem;
+  color: var(--ink);
+}
+
+.desc {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--ash);
+  line-height: 1.9;
+}
+
+/* ── Contact Cards ── */
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin: 4rem 0;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.contactCard {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 2rem;
+  gap: 0.4rem;
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s;
+  cursor: pointer;
+  background: var(--paper);
+}
+
+.contactCard:last-child { border-bottom: none; }
+
+.contactCard:hover {
+  background: var(--blush);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.platform {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.arrow {
+  font-size: 1rem;
+  color: var(--smoke);
+  transition: color 0.2s;
+}
+
+.contactCard:hover .arrow { color: var(--accent); }
+
+.handle {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 300;
+  color: var(--ink);
+}
+
+.cardDesc {
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--ash);
+  margin-top: 0.25rem;
+}
+
+/* ── Guide ── */
+.guide {
+  padding: 3rem 0 4rem;
+  border-top: 1px solid var(--line);
+}
+
+.guideTitle {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.guideList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.guideList li {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--ash);
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.guideList li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent-light);
+}
+
+/* ── Care Guide ── */
+.care {
+  padding: 3rem 0 8rem;
+  border-top: 1px solid var(--line);
+}
+
+.careList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.careList li {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--ash);
+  line-height: 1.8;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.careList li:last-child {
+  border-bottom: none;
+}
+
+.careStep {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  white-space: nowrap;
+  flex-shrink: 0;
+  width: 52px;
+}
