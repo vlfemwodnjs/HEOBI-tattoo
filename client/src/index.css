@@ -30,6 +30,13 @@ body {
   color: var(--ink);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
+  padding-left: 148px;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding-left: 0;
+  }
 }
 
 img { display: block; max-width: 100%; }

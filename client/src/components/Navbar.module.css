@@ -2,15 +2,16 @@
   position: fixed;
   top: 0;
   left: 0;
-  right: 0;
+  bottom: 0;
+  width: 148px;
   z-index: 100;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1.25rem 2.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 2rem 1.5rem;
   background: rgba(250, 247, 253, 0.93);
   backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
 }
 
 .logo {
@@ -35,7 +36,9 @@
 
 .nav {
   display: flex;
-  gap: 2.5rem;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
 }
 
 .link {
@@ -79,7 +82,17 @@
 
 @media (max-width: 640px) {
   .header {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
     padding: 1rem 1.5rem;
+    border-right: none;
+    border-bottom: 1px solid var(--line);
   }
 
   .burger {
@@ -94,6 +107,7 @@
     right: 0;
     flex-direction: column;
     gap: 0;
+    margin-top: 0;
     background: var(--paper);
     border-bottom: 1px solid var(--line);
     padding: 1rem 0;
